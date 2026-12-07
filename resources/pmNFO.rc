@@ -1,0 +1,45 @@
+#include <windows.h>
+#include "resource_ids.h"
+#include "version.h"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION PMNFO_VERSION_MAJOR, PMNFO_VERSION_MINOR, PMNFO_VERSION_PATCH, 0
+PRODUCTVERSION PMNFO_VERSION_MAJOR, PMNFO_VERSION_MINOR, PMNFO_VERSION_PATCH, 0
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", PMNFO_AUTHOR
+            VALUE "FileDescription", PMNFO_DESCRIPTION
+            VALUE "FileVersion", PMNFO_VERSION_STRING
+            VALUE "InternalName", PMNFO_PRODUCT_NAME
+            VALUE "LegalCopyright", "(c) " PMNFO_AUTHOR
+            VALUE "OriginalFilename", "pmNFO.exe"
+            VALUE "ProductName", PMNFO_PRODUCT_NAME
+            VALUE "ProductVersion", PMNFO_VERSION_STRING
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
+
+1 RT_MANIFEST "pmNFO.manifest"
+IDI_APPICON ICON "pmNFO.ico"
+
+IDR_FONT_CASCADIA  RCDATA "assets/fonts/ttf/CascadiaMono-Regular.ttf"
+IDR_FONT_JETBRAINS RCDATA "assets/fonts/ttf/JetBrainsMono-Regular.ttf"
+IDR_FONT_MONASPACE RCDATA "assets/fonts/ttf/MonaspaceNeon-Regular.otf"
+IDR_FONT_IBMPLEX   RCDATA "assets/fonts/ttf/IBMPlexMono-Regular.ttf"
+IDR_FONT_ANONYMOUS RCDATA "assets/fonts/ttf/AnonymousPro-Regular.ttf"
+IDR_FONT_COMIC     RCDATA "assets/fonts/ttf/ComicMono.ttf"
+IDR_FONT_FANTASQUE RCDATA "assets/fonts/ttf/FantasqueSansMono-Regular.ttf"
+IDR_FONT_FIRACODE  RCDATA "assets/fonts/ttf/FiraCode-Regular.ttf"
+IDR_FONT_MESLO     RCDATA "assets/fonts/ttf/MesloLGS-NF-Regular.ttf"

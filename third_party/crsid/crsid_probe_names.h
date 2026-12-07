@@ -1,0 +1,50 @@
+#pragma once
+
+// pmNFO: renames every external symbol of cRSID so that libcRSID_probe.c compiles a second,
+// independent emulator instance (its own globals) for background loop detection. Include this
+// before libcRSID.h. The list must name every non-static function and global of libcRSID.c: a
+// missing one fails the link with a duplicate definition.
+#define cRSID pmnfo_probe_cRSID
+#define cRSID_autoAdvance pmnfo_probe_cRSID_autoAdvance
+#define cRSID_C64 pmnfo_probe_cRSID_C64
+#define cRSID_close pmnfo_probe_cRSID_close
+#define cRSID_createC64 pmnfo_probe_cRSID_createC64
+#define cRSID_createCIAchip pmnfo_probe_cRSID_createCIAchip
+#define cRSID_createSIDchip pmnfo_probe_cRSID_createSIDchip
+#define cRSID_createVICchip pmnfo_probe_cRSID_createVICchip
+#define cRSID_emulateADSRs pmnfo_probe_cRSID_emulateADSRs
+#define cRSID_emulateC64 pmnfo_probe_cRSID_emulateC64
+#define cRSID_emulateCPU pmnfo_probe_cRSID_emulateCPU
+#define cRSID_emulateHQwaves pmnfo_probe_cRSID_emulateHQwaves
+#define cRSID_emulateSID_light pmnfo_probe_cRSID_emulateSID_light
+#define cRSID_generateMemoryBankPointers pmnfo_probe_cRSID_generateMemoryBankPointers
+#define cRSID_generateSample pmnfo_probe_cRSID_generateSample
+#define cRSID_generateSound pmnfo_probe_cRSID_generateSound
+#define cRSID_getPlaylengths pmnfo_probe_cRSID_getPlaylengths
+#define cRSID_getSIDbase pmnfo_probe_cRSID_getSIDbase
+#define cRSID_getSIDchannel pmnfo_probe_cRSID_getSIDchannel
+#define cRSID_getSIDlevel pmnfo_probe_cRSID_getSIDlevel
+#define cRSID_getSIDmodel pmnfo_probe_cRSID_getSIDmodel
+#define cRSID_init pmnfo_probe_cRSID_init
+#define cRSID_initC64 pmnfo_probe_cRSID_initC64
+#define cRSID_initCIAchip pmnfo_probe_cRSID_initCIAchip
+#define cRSID_initCPU pmnfo_probe_cRSID_initCPU
+#define cRSID_initMem pmnfo_probe_cRSID_initMem
+#define cRSID_initSIDchip pmnfo_probe_cRSID_initSIDchip
+#define cRSID_initSIDtune pmnfo_probe_cRSID_initSIDtune
+#define cRSID_initVICchip pmnfo_probe_cRSID_initVICchip
+#define cRSID_MD5_calculateSum pmnfo_probe_cRSID_MD5_calculateSum
+#define cRSID_nextSubtune pmnfo_probe_cRSID_nextSubtune
+#define cRSID_pauseSIDtune pmnfo_probe_cRSID_pauseSIDtune
+#define cRSID_playSIDtune pmnfo_probe_cRSID_playSIDtune
+#define cRSID_prevSubtune pmnfo_probe_cRSID_prevSubtune
+#define cRSID_processSIDfileData pmnfo_probe_cRSID_processSIDfileData
+#define cRSID_setBASICdata pmnfo_probe_cRSID_setBASICdata
+#define cRSID_setC64 pmnfo_probe_cRSID_setC64
+#define cRSID_setCallBack__autoAdvance pmnfo_probe_cRSID_setCallBack__autoAdvance
+#define cRSID_setKERNALdata pmnfo_probe_cRSID_setKERNALdata
+#define cRSID_setROMcontent pmnfo_probe_cRSID_setROMcontent
+#define cRSID_setSIDmodel pmnfo_probe_cRSID_setSIDmodel
+#define cRSID_setSIDmodels pmnfo_probe_cRSID_setSIDmodels
+#define cRSID_setSongLengthData pmnfo_probe_cRSID_setSongLengthData
+#define cRSID_startSubtune pmnfo_probe_cRSID_startSubtune
